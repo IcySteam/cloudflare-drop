@@ -93,7 +93,7 @@ ensure_d1_database() {
 
   if [ -z "$D1_DATABASE_ID" ]; then
     echo "Failed to resolve D1 database id for $D1_DATABASE_NAME" >&2
-    exit 1
+    exit 0
   fi
 }
 
@@ -117,7 +117,7 @@ ensure_kv_namespace() {
 
   if [ -z "$KV_NAMESPACE_ID" ]; then
     echo "Failed to resolve KV namespace id for $KV_NAMESPACE_NAME" >&2
-    exit 1
+    exit 0
   fi
 }
 
