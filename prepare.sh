@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-set -euo pipefail
+set -uo pipefail
 
 DEFAULT_D1_NAME="cloudflare-drop"
 DEFAULT_KV_NAMESPACE_NAME="cloudflare-drop-file-drops"
