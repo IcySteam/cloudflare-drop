@@ -49,10 +49,10 @@ afterEach(() => {
 })
 
 describe('i18n locale selection', () => {
-  test('keeps Simplified Chinese as the default locale', () => {
-    expect(DEFAULT_LOCALE).toBe('zh-CN')
-    expect(detectLocale()).toBe('zh-CN')
-    expect(t('common.share')).toBe('分享')
+  test('keeps English as the default locale', () => {
+    expect(DEFAULT_LOCALE).toBe('en')
+    expect(detectLocale()).toBe('en')
+    expect(t('common.share')).toBe('Share')
   })
 
   test('detects supported browser locales and prefers saved settings', () => {
